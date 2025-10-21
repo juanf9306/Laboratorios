@@ -1,4 +1,5 @@
-# Default is "World"
+# Default is "Mundo"
+
 name = ARGV.first || "World"
 
 puts "Hello, #{name}!"
